@@ -22,7 +22,7 @@ public class Castle : MonoBehaviour, IClickable
 
     public void OnClicked()
     {
-        //if (!manager.IsCastleUIActive())
+        if (!manager.IsCastleUIActive())
             manager.ShowCastlePanel(castle);
     }
 }
